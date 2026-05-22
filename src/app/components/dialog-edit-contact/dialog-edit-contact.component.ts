@@ -13,7 +13,7 @@ export class DialogEditContactComponent {
   constructor(
     @Inject(MAT_DIALOG_DATA) private data: any,
     private dialogRef: MatDialogRef<DialogEditContactComponent>,
-    public contactService: ContactService
+    // public contactService: ContactService
   ) {
     this.selectedContact = this.data.selectedContact;
   }
@@ -26,11 +26,11 @@ export class DialogEditContactComponent {
       phone: this.selectedContact.phone,
     };
 
-    this.contactService.updateContactService(contactId, updatedData);
+    // this.contactService.updateContactService(contactId, updatedData);
   }
 
   deleteContact(contactId: string) {
-    this.contactService.deleteContactService(contactId);
+    // this.contactService.deleteContactService(contactId);
     this.dialogRef.close(null);
   }
 }

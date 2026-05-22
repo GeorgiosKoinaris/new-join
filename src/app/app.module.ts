@@ -26,10 +26,10 @@ import { DialogAddNewContactComponent } from './components/dialog-add-new-contac
 import { MatDialogModule } from '@angular/material/dialog';
 import { FormsModule } from '@angular/forms';
 import { DialogEditContactComponent } from './components/dialog-edit-contact/dialog-edit-contact.component';
-import { initializeApp, provideFirebaseApp } from '@angular/fire/app';
-import { environment } from '../environments/environment';
-import { provideAuth, getAuth } from '@angular/fire/auth';
-import { provideFirestore, getFirestore } from '@angular/fire/firestore';
+// import { initializeApp, provideFirebaseApp } from '@angular/fire/compat/app';
+// import { environment } from '../environments/environment';
+// import { provideAuth, getAuth } from '@angular/fire/compat/auth';
+// import { provideFirestore, getFirestore } from '@angular/fire/compat/firestore';
 
 @NgModule({
   declarations: [
@@ -61,9 +61,9 @@ import { provideFirestore, getFirestore } from '@angular/fire/firestore';
     MatIconModule,
     MatDialogModule,
     FormsModule,
-    provideFirebaseApp(() => initializeApp(environment.firebase)),
-    provideAuth(() => getAuth()),
-    provideFirestore(() => getFirestore()),
+    // provideFirebaseApp(() => initializeApp(environment.firebase)),
+    // provideAuth(() => getAuth()),
+    // provideFirestore(() => getFirestore()),
   ],
   providers: [],
   bootstrap: [AppComponent],
