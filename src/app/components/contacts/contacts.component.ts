@@ -5,9 +5,10 @@ import { DialogEditContactComponent } from 'src/app/components/dialog-edit-conta
 // import { ContactService } from 'src/app/services/contact.service';
 
 @Component({
-  selector: 'app-contacts',
-  templateUrl: './contacts.component.html',
-  styleUrls: ['./contacts.component.scss'],
+    selector: 'app-contacts',
+    templateUrl: './contacts.component.html',
+    styleUrls: ['./contacts.component.scss'],
+    standalone: false
 })
 export class ContactsComponent {
   selectedContact: any;

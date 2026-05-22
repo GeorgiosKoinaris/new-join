@@ -3,9 +3,10 @@ import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog';
 import { ContactService } from 'src/app/services/contact.service';
 
 @Component({
-  selector: 'app-dialog-edit-contact',
-  templateUrl: './dialog-edit-contact.component.html',
-  styleUrls: ['./dialog-edit-contact.component.scss'],
+    selector: 'app-dialog-edit-contact',
+    templateUrl: './dialog-edit-contact.component.html',
+    styleUrls: ['./dialog-edit-contact.component.scss'],
+    standalone: false
 })
 export class DialogEditContactComponent {
   selectedContact: any;
